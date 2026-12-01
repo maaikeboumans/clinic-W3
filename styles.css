@@ -132,3 +132,6 @@ nav {
 header, main, footer {
   padding: 0 1rem;
 }
+
+/* Prices */
+#prices li { color: #0b6e4f; font-weight: 700; }
